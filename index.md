@@ -1,7 +1,7 @@
 
 # Osman Arias's Portfolio
 
-This is my home page! My name is Osman Arias and I am a Electrical Engineering Major at CSUF. I am planning to graduate in 2028.
+This is my home page! My name is Osman Arias and I am a Electrical Engineering Major at California State University, Fullerton. I am planning to graduate in 2028.
 
 My Github page is http://github.com/osmanarias
 
